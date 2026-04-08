@@ -14,47 +14,135 @@
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body class="bg-neutral-100 text-neutral-800 font-sans">
-    <header class="border-b border-neutral-200 bg-neutral-50">
-      <div class="max-w-2xl mx-auto px-8 py-8">
-        <h1 class="text-3xl font-semibold text-neutral-900 tracking-tight">
-          Recepti
-        </h1>
-      </div>
+  <body
+    class="min-h-screen font-sans bg-gradient-to-br from-fuchsia-500 via-rose-400 to-yellow-300 text-gray-900 flex flex-col"
+  >
+    <!-- Hero Section -->
+    <header
+      class="relative z-10 flex flex-col items-center justify-center py-12 px-4"
+    >
+      <div
+        class="absolute inset-0 w-full h-full bg-white/20 backdrop-blur-md -z-10"
+      ></div>
+      <span class="text-7xl md:text-8xl drop-shadow-lg mb-4 select-none"
+        >🍽️</span
+      >
+      <h1
+        class="text-4xl md:text-6xl font-extrabold tracking-tight text-white drop-shadow-2xl uppercase text-center mb-2"
+      >
+        Ratinac Recipes
+      </h1>
+      <p
+        class="text-lg md:text-2xl font-semibold text-white/90 text-center max-w-xl mb-6"
+      >
+        Dive into a world of bold flavors and vibrant dishes. Discover, share,
+        and celebrate maximalist cooking!
+      </p>
+      <a
+        href="#recipes"
+        class="px-8 py-3 rounded-full bg-white text-fuchsia-700 font-bold text-lg shadow-xl hover:bg-fuchsia-100 hover:scale-105 transition-all border-4 border-fuchsia-400"
+      >
+        Browse Recipes
+      </a>
     </header>
 
-    <main class="max-w-2xl mx-auto px-8 py-10">
-      <section
-        class="border-l-4 border-neutral-300 pl-8 bg-white rounded-lg shadow-none py-8"
-      >
-        <p class="text-lg leading-relaxed mb-6 text-neutral-700">
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
-          corrupti necessitatibus deleniti sit repellat voluptates, consequatur
-          iusto optio voluptatum. Eligendi consequuntur officia temporibus
-          dolores facilis odit suscipit sint beatae officiis!
-        </p>
-
-        <ul class="space-y-2 list-disc pl-6 text-base text-neutral-700">
-          <li>Mleko</li>
-          <li>Biber</li>
-          <li>So</li>
-          <li>Sok</li>
-        </ul>
-
-        <div class="mt-8">
-          <a
-            class="inline-block px-4 py-2 rounded border border-neutral-300 bg-neutral-50 text-neutral-700 hover:bg-neutral-100 transition focus:outline-none focus:ring-2 focus:ring-neutral-300"
-            href="#"
+    <!-- Main Content: Recipe List -->
+    <main
+      id="recipes"
+      class="flex-1 flex flex-col items-center justify-center py-10 px-4"
+    >
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full max-w-4xl">
+        <!-- Recipe Card 1 -->
+        <div
+          class="bg-white/80 rounded-3xl shadow-2xl p-6 flex flex-col items-center border-4 border-fuchsia-300 hover:scale-105 hover:border-yellow-400 transition-all cursor-pointer"
+        >
+          <span class="text-5xl mb-2">🥛</span>
+          <h2 class="text-2xl font-bold mb-1 text-fuchsia-700">
+            Mleko Delight
+          </h2>
+          <p class="text-base text-gray-700 mb-2 text-center">
+            A creamy, refreshing classic—perfect for any meal or as a base for
+            your culinary creations.
+          </p>
+          <span
+            class="inline-block bg-fuchsia-100 text-fuchsia-700 px-3 py-1 rounded-full text-xs font-bold"
+            >Dairy</span
           >
-            Akcija
-          </a>
         </div>
-      </section>
+        <!-- Recipe Card 2 -->
+        <div
+          class="bg-white/80 rounded-3xl shadow-2xl p-6 flex flex-col items-center border-4 border-rose-300 hover:scale-105 hover:border-yellow-400 transition-all cursor-pointer"
+        >
+          <span class="text-5xl mb-2">🌶️</span>
+          <h2 class="text-2xl font-bold mb-1 text-rose-700">Biber Blast</h2>
+          <p class="text-base text-gray-700 mb-2 text-center">
+            Turn up the heat with this pepper-packed recipe, bursting with color
+            and spice.
+          </p>
+          <span
+            class="inline-block bg-rose-100 text-rose-700 px-3 py-1 rounded-full text-xs font-bold"
+            >Spicy</span
+          >
+        </div>
+        <!-- Recipe Card 3 -->
+        <div
+          class="bg-white/80 rounded-3xl shadow-2xl p-6 flex flex-col items-center border-4 border-yellow-300 hover:scale-105 hover:border-fuchsia-400 transition-all cursor-pointer"
+        >
+          <span class="text-5xl mb-2">🧂</span>
+          <h2 class="text-2xl font-bold mb-1 text-yellow-700">So Sensation</h2>
+          <p class="text-base text-gray-700 mb-2 text-center">
+            Elevate every dish with a pinch of style—this recipe is all about
+            the perfect seasoning.
+          </p>
+          <span
+            class="inline-block bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-bold"
+            >Essentials</span
+          >
+        </div>
+        <!-- Recipe Card 4 -->
+        <div
+          class="bg-white/80 rounded-3xl shadow-2xl p-6 flex flex-col items-center border-4 border-sky-300 hover:scale-105 hover:border-fuchsia-400 transition-all cursor-pointer"
+        >
+          <span class="text-5xl mb-2">🥤</span>
+          <h2 class="text-2xl font-bold mb-1 text-sky-700">Sok Splash</h2>
+          <p class="text-base text-gray-700 mb-2 text-center">
+            A juicy, refreshing beverage to brighten up your maximalist feast.
+          </p>
+          <span
+            class="inline-block bg-sky-100 text-sky-700 px-3 py-1 rounded-full text-xs font-bold"
+            >Drinks</span
+          >
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col items-center">
+        <a
+          href="#"
+          class="px-10 py-4 rounded-full bg-gradient-to-r from-yellow-400 via-fuchsia-500 to-rose-500 text-white font-extrabold text-2xl shadow-2xl hover:scale-110 hover:from-fuchsia-400 hover:to-yellow-400 transition-all border-4 border-white"
+        >
+          Submit Your Recipe
+        </a>
+        <p class="mt-4 text-white/80 text-lg font-semibold">
+          Unleash your creativity and join the maximalist movement!
+        </p>
+      </div>
     </main>
 
-    <footer class="mt-16 border-t border-neutral-200 bg-neutral-50">
-      <div class="max-w-2xl mx-auto px-8 py-6 text-xs text-neutral-400">
-        © 2026 Ratinac
+    <!-- Footer -->
+    <footer
+      class="relative z-10 mt-12 border-t-4 border-white bg-gradient-to-r from-fuchsia-600 via-rose-500 to-yellow-400"
+    >
+      <div
+        class="max-w-4xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-2"
+      >
+        <span class="text-white font-bold text-lg tracking-widest"
+          >RATINAC</span
+        >
+        <span class="text-white/80 text-sm"
+          >© 2026 Ratinac. All rights reserved.</span
+        >
+        <span class="text-white/60 text-xs"
+          >Made with <span class="animate-pulse">❤️</span> & Tailwind CSS</span
+        >
       </div>
     </footer>
   </body>
