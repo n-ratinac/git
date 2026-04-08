@@ -1,22 +1,55 @@
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <!-- Tailwind Play CDN (no npm required) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {},
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body>
-    <h1>Pocetna strana</h1>
-    <p>
-      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
-      corrupti necessitatibus deleniti sit repellat voluptates, consequatur
-      iusto optio voluptatum. Eligendi consequuntur officia temporibus dolores
-      facilis odit suscipit sint beatae officiis!
-    </p>
-    <ul>
-      <li>Mleko</li>
-      <li>Biber</li>
-      <li>So</li>
-      <li>Sok</li>
-    </ul>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <header class="bg-white shadow-sm">
+      <div class="max-w-2xl mx-auto px-4 py-6">
+        <h1 class="text-2xl font-bold text-gray-900">Početna strana</h1>
+      </div>
+    </header>
+
+    <main class="max-w-2xl mx-auto px-4 py-6">
+      <p class="text-base leading-relaxed mb-4">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+        corrupti necessitatibus deleniti sit repellat voluptates, consequatur
+        iusto optio voluptatum. Eligendi consequuntur officia temporibus dolores
+        facilis odit suscipit sint beatae officiis!
+      </p>
+
+      <ul class="space-y-2 list-disc pl-5">
+        <li class="text-sm md:text-base">Mleko</li>
+        <li class="text-sm md:text-base">Biber</li>
+        <li class="text-sm md:text-base">So</li>
+        <li class="text-sm md:text-base">Sok</li>
+      </ul>
+
+      <div class="mt-6">
+        <a
+          class="inline-block bg-sky-500 text-white px-4 py-2 rounded shadow-sm hover:bg-sky-600 transition"
+          href="#"
+        >
+          Akcija
+        </a>
+      </div>
+    </main>
+
+    <footer class="mt-12 border-t bg-white">
+      <div class="max-w-2xl mx-auto px-4 py-4 text-xs text-gray-500">
+        © 2026 Ratinac
+      </div>
+    </footer>
   </body>
 </html>
